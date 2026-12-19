@@ -1,22 +1,9 @@
 {{ define "main" }}
 <div class="container">
   <section class="about">
-    <p>
-      rogg is a routing stack written in Rust. It comprises rogg-bgpd, a fast and observable BGP daemon, ggsh, the gg shell for managing it, and the rogg Rust library for running BGP in your own program. See the <a href="https://docs.roggnet.com/">docs</a>.
-    </p>
-  </section>
-
-  {{ $newsPosts := where .Site.RegularPages "Type" "news" }}
-  {{ $newsPosts = $newsPosts | first 5 }}
-  {{ if $newsPosts }}
-  <section class="news">
-    <h2>Latest News</h2>
-    <ul class="news-list">
-      {{ range $newsPosts }}
-        {{ partial "news-item.html" . }}
-      {{ end }}
+    <ul>
+      <li><a href="https://ggrt.roggnet.com/">ggrt</a> - a routing stack written in Rust</li>
     </ul>
   </section>
-  {{ end }}
 </div>
 {{ end }}

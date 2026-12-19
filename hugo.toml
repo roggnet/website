@@ -1,6 +1,7 @@
 baseURL = 'https://www.roggnet.com/'
 languageCode = 'en-us'
-title = 'rogg'
+title = 'roggnet'
+disableKinds = ['taxonomy', 'term', 'rss']
 
 [markup]
   [markup.goldmark]
@@ -17,4 +18,4 @@ title = 'rogg'
     noClasses = false
 
 [params]
-  description = 'Fast and observable BGP'
+  description = 'roggnet'
