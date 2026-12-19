@@ -7,10 +7,10 @@ aliases = ['/doc/download/']
 
 ### Pre-built Binaries
 
-Download the [latest release](https://github.com/roggnetwork/rogg/releases/latest) for your platform:
+Download the [latest release](https://github.com/roggnet/rogg/releases/latest) for your platform:
 
 ```bash
-curl -LO https://github.com/roggnetwork/rogg/releases/download/<version>/rogg-<version>-x86_64-linux.tar.gz
+curl -LO https://github.com/roggnet/rogg/releases/download/<version>/rogg-<version>-x86_64-linux.tar.gz
 tar xzf rogg-<version>-x86_64-linux.tar.gz
 ```
 
@@ -26,7 +26,7 @@ The daemon used to be called `bgpggd`. For one release, a `bgpggd` binary still 
 Requires Rust.
 
 ```bash
-git clone https://github.com/roggnetwork/rogg.git
+git clone https://github.com/roggnet/rogg.git
 cd rogg
 make
 ```
@@ -43,7 +43,7 @@ The image used to be `roggnetwork/bgpgg`.
 
 ### Rust Library
 
-See [Rust Library](https://docs.roggnetwork.com/library/).
+See [Rust Library](https://docs.roggnet.com/library/).
 
 ## Quick Start
 
@@ -82,7 +82,7 @@ ggsh> show bgp summary
 ggsh> exit
 ```
 
-See the [docs](https://docs.roggnetwork.com/) for configuration, policy and the full ggsh reference.
+See the [docs](https://docs.roggnet.com/) for configuration, policy and the full ggsh reference.
 
 ## Docker
 
@@ -107,10 +107,10 @@ docker exec rogg ggsh show bgp summary
 docker exec rogg ggsh show bgp routes
 ```
 
-For two peered routers, use the [compose file](https://github.com/roggnetwork/rogg/blob/master/docker/docker-compose.yml):
+For two peered routers, use the [compose file](https://github.com/roggnet/rogg/blob/master/docker/docker-compose.yml):
 
 ```bash
-curl -LO https://raw.githubusercontent.com/roggnetwork/rogg/master/docker/docker-compose.yml
+curl -LO https://raw.githubusercontent.com/roggnet/rogg/master/docker/docker-compose.yml
 docker compose up -d
 docker exec rogg1 ggsh show bgp summary
 ```
